@@ -41,3 +41,4 @@ console.log(typeof cric)
 //        Function  =>  function
 //        Object  =>  object
 
+console.log("hello")
