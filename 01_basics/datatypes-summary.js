@@ -1,4 +1,7 @@
 //Premitive data types
+
+//const { captureOwnerStack } = require("react");
+
 // 7 types string ,number,boolean,undefined,null,symbol,bigInt //immumtable
 const score =100
 const scoreValue = 102.3
@@ -42,3 +45,21 @@ console.log(typeof cric)
 //        Object  =>  object
 
 console.log("hello")
+
+//    //
+//memories //stack and heap
+//stack(premitive) heap(non-premitive)
+let myFavplayer = "kohli"
+let anothername = myFavplayer
+anothername  = "virat"
+console.log(myFavplayer)
+console.log(anothername) //duplicate in stack we are copying
+
+let userOne ={ //heap
+   email:"sasi@gmail.com",
+   upi:"user@ybl"
+}
+let userTwo = userOne
+userTwo.email = "vattam@gmail.com"
+console.log(userOne.email);
+console.log(userTwo.email)
